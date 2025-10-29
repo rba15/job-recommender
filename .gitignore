@@ -1,0 +1,32 @@
+# Data
+*.csv
+*.pkl
+*.npy
+*.json
+
+# Models
+models/
+splits/
+results/
+
+# Environment
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
