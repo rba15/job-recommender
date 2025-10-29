@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+scipy
+surprise
+optuna
+pyodbc
+geopy
+jupyter
+matplotlib
+seaborn
+tqdm
+python-dotenv
